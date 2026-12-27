@@ -1,6 +1,6 @@
 # Max Dices
 
-Un jeu de dés et d'aventure, en pixel art, qui se joue dans le navigateur, sur téléphone ou sur ordinateur.
+Un jeu de dés et d'aventure, en pixel art, qui se joue dans le navigateur, sur téléphone ou sur ordinateur, au doigt, au clavier et à la souris, ou à la manette.
 
 ## ▶️ [Jouer](https://maxwellfr.github.io/max-dices/)
 
