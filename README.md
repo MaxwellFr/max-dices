@@ -17,4 +17,5 @@ Deux chapitres sont jouables. Le premier suit l'histoire du jeu, le deuxième es
 ## Bon à savoir
 
 - Ta partie est gardée dans ton navigateur : reviens avec le même appareil et le même navigateur pour la continuer. En navigation privée, elle est perdue.
+- Pour repartir de zéro, choisis « Recommencer depuis le début » sur l'écran de titre. Le jeu te demande confirmation avant d'effacer ta partie.
 - Le jeu est en cours de création. Cette page change seulement aux grandes nouveautés.
