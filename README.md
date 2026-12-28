@@ -6,7 +6,7 @@ Un jeu de dés et d'aventure, en pixel art, qui se joue dans le navigateur, sur 
 
 Rien à installer, pas de compte à créer.
 
-![Quatre moments de la carte 1 : le village de Chênegard, la ferme, la cave aux araignées et un combat contre un renard](images/apercu.jpg)
+![Quatre moments de la carte 1 : un dialogue à la ferme, l'inventaire, la carte de Chênegard et un combat contre un renard](images/apercu.jpg)
 
 ## Le jeu
 
