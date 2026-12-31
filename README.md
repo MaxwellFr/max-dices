@@ -10,9 +10,9 @@ Rien à installer, pas de compte à créer.
 
 ## Le jeu
 
-Tu explores une grande carte, tu aides ses habitants, tu récoltes, tu apprends des métiers et tu fabriques ton équipement. En combat, les dés rouges attaquent et le dé bleu défend. Une cave aux araignées, une mine et un nid de frelons attendent les plus curieux.
+Tu explores une grande carte, tu aides ses habitants, tu récoltes, tu apprends des métiers et tu fabriques ton équipement. En combat, les dés rouges attaquent et le dé bleu défend. Une cave aux araignées, des mines, un nid de frelons et une crypte attendent les plus curieux.
 
-Deux cartes suivent l'histoire du jeu : Chênegard, ses douze quêtes et ses habitants, puis le bois de Courtefeuille et Huit-Enseignes, la ville des métiers, avec seize quêtes. La suite est en cours d'écriture.
+Trois cartes suivent l'histoire du jeu : Chênegard, ses douze quêtes et ses habitants, le bois de Courtefeuille et Huit-Enseignes, la ville des métiers, avec seize quêtes, puis le Nord sauvage, ses loups, sa tour en ruine et ses six quêtes. La suite est en cours d'écriture.
 
 ## Bon à savoir
 
