@@ -12,7 +12,7 @@ Rien à installer, pas de compte à créer.
 
 Tu explores une grande carte, tu aides ses habitants, tu récoltes, tu apprends des métiers et tu fabriques ton équipement. En combat, les dés rouges attaquent et le dé bleu défend. Une cave aux araignées, des mines, un nid de frelons et une crypte attendent les plus curieux.
 
-Trois cartes suivent l'histoire du jeu : Chênegard, ses douze quêtes et ses habitants, le bois de Courtefeuille et Huit-Enseignes, la ville des métiers, avec seize quêtes, puis le Nord sauvage, ses loups, sa tour en ruine et ses six quêtes. À Chênegard, chacun vit sa journée, et toutes les maisons se visitent, de jour comme de nuit. La suite est en cours d'écriture.
+Trois cartes suivent l'histoire du jeu : Chênegard, ses douze quêtes et ses habitants, le bois de Courtefeuille et Huit-Enseignes, la ville des métiers, avec seize quêtes, puis le Nord sauvage, ses loups, sa tour en ruine et ses six quêtes. À Chênegard et à Huit-Enseignes, chacun vit sa journée, et les maisons se visitent, de jour comme de nuit. La suite est en cours d'écriture.
 
 ## Bon à savoir
 
